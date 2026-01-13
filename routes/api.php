@@ -47,7 +47,7 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::delete('/projects/{project}', [ProjectController::class, 'destroy']);
 
     // Hero Update
-    Route::put('/hero', [HeroSectionController::class, 'update']);
+    Route::put('/hero/{heroSection}', [HeroSectionController::class, 'update']);
 
     // Auth
     Route::post('/logout', [AuthController::class, 'logout']);

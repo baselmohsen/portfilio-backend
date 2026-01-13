@@ -1,9 +1,20 @@
 <?php
+
+
+
+
+
+
+
+
+
 return [
 
     'paths' => ['api/*', 'sanctum/csrf-cookie', 'login', 'logout'],
 
     'allowed_methods' => ['*'],
+
+        // https://basel-portfilio.netlify.app
 
     'allowed_origins' => ['http://localhost:5173'],
 

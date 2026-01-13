@@ -3,87 +3,45 @@
 namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
-use App\Models\Project;
+use Illuminate\Support\Facades\DB;
 
 class ProjectSeeder extends Seeder
 {
-    public function run()
+    public function run(): void
     {
-        $projects = [
+        DB::table('projects')->insert([
             [
-                'name' => 'Portfolio Website',
-                'description' => 'A personal portfolio website built with React and Tailwind.',
-                'live_demo' => 'https://example.com/portfolio',
-                'github_repo' => 'https://github.com/example/portfolio',
-                'image' => 'projects/1.png',
+                'name' => 'E-Commerce Management System',
+                'description' => 'A complete e-commerce management system for handling products, categories, orders, and users. Built with a RESTful API architecture and designed to be scalable and maintainable.',
+                'live_demo' => 'https://your-demo-link.com',
+                'github_repo' => 'https://github.com/your-username/ecommerce',
+                'created_at' => now(),
+                'updated_at' => now(),
             ],
             [
-                'name' => 'E-commerce App',
-                'description' => 'An online shop built with Laravel and Vue.js.',
-                'live_demo' => 'https://example.com/shop',
-                'github_repo' => 'https://github.com/example/ecommerce',
-                'image' => 'projects/2.png',
+                'name' => 'Online Courses Platform',
+                'description' => 'An online learning platform for managing courses and lessons with a clean API structure and well-designed database schema.',
+                'live_demo' => 'https://your-demo-link.com',
+                'github_repo' => 'https://github.com/your-username/courses-platform',
+                'created_at' => now(),
+                'updated_at' => now(),
             ],
             [
-                'name' => 'Blog Platform',
-                'description' => 'A blog platform built with Laravel.',
-                'live_demo' => 'https://example.com/blog',
-                'github_repo' => 'https://github.com/example/blog',
-                'image' => 'projects/3.png',
+                'name' => 'POS System',
+                'description' => 'A point of sale system designed to manage in-store sales operations, invoices, and stock with fast and reliable backend processing.',
+                'live_demo' => 'https://your-demo-link.com',
+                'github_repo' => 'https://github.com/your-username/pos-system',
+                'created_at' => now(),
+                'updated_at' => now(),
             ],
             [
-                'name' => 'Task Manager',
-                'description' => 'A todo/task manager app built with React.',
-                'live_demo' => 'https://example.com/tasks',
-                'github_repo' => 'https://github.com/example/task-manager',
-                'image' => 'projects/4.png',
+                'name' => 'Clinic Management System',
+                'description' => 'A clinic management system built using pure PHP and MySQL without any framework, focusing on backend fundamentals and real-world business logic.',
+                'live_demo' => null,
+                'github_repo' => 'https://github.com/your-username/clinic-system',
+                'created_at' => now(),
+                'updated_at' => now(),
             ],
-            [
-                'name' => 'Chat App',
-                'description' => 'A real-time chat application built with Node.js.',
-                'live_demo' => 'https://example.com/chat',
-                'github_repo' => 'https://github.com/example/chat-app',
-                'image' => 'projects/5.png',
-            ],
-            [
-                'name' => 'Weather App',
-                'description' => 'A weather forecast app built with React.',
-                'live_demo' => 'https://example.com/weather',
-                'github_repo' => 'https://github.com/example/weather-app',
-                'image' => 'projects/6.png',
-            ],
-            [
-                'name' => 'Movie DB',
-                'description' => 'A movie database app using TMDB API.',
-                'live_demo' => 'https://example.com/movies',
-                'github_repo' => 'https://github.com/example/movie-db',
-                'image' => 'projects/7.png',
-            ],
-            [
-                'name' => 'Task Scheduler',
-                'description' => 'A scheduler app built with Laravel.',
-                'live_demo' => 'https://example.com/scheduler',
-                'github_repo' => 'https://github.com/example/scheduler',
-                'image' => 'projects/8.png',
-            ],
-            [
-                'name' => 'Fitness Tracker',
-                'description' => 'An app to track fitness activities.',
-                'live_demo' => 'https://example.com/fitness',
-                'github_repo' => 'https://github.com/example/fitness-tracker',
-                'image' => 'projects/9.png',
-            ],
-            [
-                'name' => 'Recipe App',
-                'description' => 'An app to find and save recipes.',
-                'live_demo' => 'https://example.com/recipes',
-                'github_repo' => 'https://github.com/example/recipe-app',
-                'image' => 'projects/10.png',
-            ],
-        ];
-
-        foreach ($projects as $project) {
-            Project::create($project);
-        }
+        ]);
     }
 }
